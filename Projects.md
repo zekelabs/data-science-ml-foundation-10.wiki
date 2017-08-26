@@ -9,3 +9,5 @@
 * M_weekly: Median weekly income for male workers, in USD.
 * F_workers: Number of female workers, in thousands.
 * F_weekly: Median weekly income for female workers, in USD
+
+https://github.com/zekelabs/data-science-ml-foundation-10/blob/master/incomes-by-career-and-gender.zip
