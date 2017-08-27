@@ -11,3 +11,5 @@
 * F_weekly: Median weekly income for female workers, in USD
 
 https://github.com/zekelabs/data-science-ml-foundation-10/blob/master/incomes-by-career-and-gender.zip
+
+3. Fake news detection
