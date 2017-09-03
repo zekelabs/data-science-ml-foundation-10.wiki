@@ -12,4 +12,7 @@
 
 https://github.com/zekelabs/data-science-ml-foundation-10/blob/master/incomes-by-career-and-gender.zip
 
+Questions
+* Show sectors doing good/bad on gender equality
+
 3. Fake news detection
