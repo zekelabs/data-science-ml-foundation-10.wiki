@@ -15,4 +15,8 @@ https://github.com/zekelabs/data-science-ml-foundation-10/blob/master/incomes-by
 Questions
 * Show sectors doing good/bad on gender equality
 
+Hints:
+* df = df[~(df.M_weekly == 'Na')]
+* df = df[~(df.F_weekly == 'Na')]
+
 3. Fake news detection
