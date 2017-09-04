@@ -10,23 +10,23 @@
 
 ### Module 3 : Pandas ( 3 hours )
 
-### Module 4 : Pandas ( 3 hours )
+### Module 4 : Pandas & Matplotlib ( 3 hours )
 
-### Module 5 : Matplotlib ( 3 hours )
+### Module 5 : Statistics, Linear Algebra & Matrix Operations ( 3 hours )
 
-### Module 6 : Introduction to Machine Learning & Scikit-learn
+### Module 6 : Introduction to Machine Learning & Scikit-learn ( 3 hours )
 
-### Module 7 : Linear Regression
+### Module 7 : Linear Regression ( 3 hours )
 
-### Module 8 : Naive Bayes
+### Module 8 : Logistic Regression & Naive Bayes ( 3 hours )
 
-### Module 9 : Hyper Parameter & Model Validation
+### Module 9 : Feature Engineering, Hyper Parameter, Model Validation ( 3 hours )
 
-### Module 10 : Feature Engineering
+### Module 10 : Decision Trees & Random Forest ( 3 hours ) 
 
-### Module 11 : Decision Trees & Random Forest
+### Module 11 : k-Means Clustering ( 3 hours )
 
-### Module 12 : k-Means Clustering
+### Module 12 : Principal Component Analysis ( 3 hours )
 
 ### Project 1 : ( 2 hours )
 
