@@ -28,7 +28,7 @@
 
 ### Module 12 : k-Means Clustering
 
-### Project 1 : 
+### Project 1 : ( 2 hours )
 
-### Project 2 : 
+### Project 2 : ( 2 hours )
 
