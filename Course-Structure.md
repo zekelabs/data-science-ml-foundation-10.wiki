@@ -86,6 +86,7 @@
 * Grid Search
 * Cross Validation
 * Finding accuracy - Precision, Recall 
+* Confusion Matrix
 
 ### Module 10 : Decision Trees & Random Forest ( 3 hours ) 
 * Understanding decision trees
