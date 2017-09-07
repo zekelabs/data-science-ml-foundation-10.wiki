@@ -22,31 +22,30 @@
 * Operations-in-Pandas	
 
 ### Module 3 : Pandas ( 3 hours )
-03.04-Missing-Values.ipynb	
-03.05-Hierarchical-Indexing.ipynb	
-03.06-Concat-And-Append.ipynb	
+* Missing-Values.ipynb	
+* Hierarchical-Indexing.ipynb	
+* Concat-And-Append.ipynb	
 * Merge-and-Join.ipynb	
 * Aggregation-and-Grouping.ipynb	
 * Pivot-Tables.ipynb	
 
 ### Module 4 : Pandas & Matplotlib ( 3 hours )
-03.10-Working-With-Strings.ipynb	
-03.11-Working-with-Time-Series.ipynb	
-03.12-Performance-Eval-and-Query.ipynb
+* Working-With-Strings	
+* Working-with-Time-Series	
+* Performance-Eval-and-Query
 * Introduction to Matplotlib
-* Simple-Line-Plots.ipynb	Finalize table of contents & navigation links	9 months ago
-* Simple-Scatter-Plots.ipynb	Typo: remove duplicate 'given in pixels' (issue #27)	8 months ago
-* Density-and-Contour-Plots.ipynb	Finalize table of contents & navigation links	9 months ago
-* Histograms-and-Binnings.ipynb	Finalize table of contents & navigation links	9 months ago
-* Customizing-Legends.ipynb	Finalize table of contents & navigation links	9 months ago
-* Customizing-Colorbars.ipynb	Finalize table of contents & navigation links	9 months ago
-* Multiple-Subplots.ipynb	plt.axes args are [left, bottom, width, height]	8 months ago
-* Text-and-Annotation.ipynb	Finalize table of contents & navigation links	9 months ago
-* Customizing-Ticks.ipynb	Finalize table of contents & navigation links	9 months ago
-04.11-Settings-and-Stylesheets.ipynb	Change http to https on a reference	7 months ago
-04.12-Three-Dimensional-Plotting.ipynb	Fix a few typos	7 months ago
-04.13-Geographic-Data-With-Basemap.ipynb	Finalize table of contents & navigation links	9 months ago
-04.14-Visualization-With-Seaborn.ipynb
+* Simple-Line-Plots	
+* Simple-Scatter-Plots	
+* Density-and-Contour-Plots
+* Histograms-and-Binnings	
+* Customizing-Legends	
+* Customizing-Colorbars	
+* Multiple-Subplots	
+* Text-and-Annotation	
+* Customizing-Ticks	
+* Settings-and-Stylesheets	
+* Three-Dimensional-Plotting	
+* Visualization-With-Seaborn
 
 ### Module 5 : Statistics, Linear Algebra & Matrix Operations ( 2 hours )
 * Understanding Distribution
@@ -78,14 +77,23 @@
 * Fundamentals of classification
 * Deep dive into logistic regression
 * Cost Function of logistic regression
-* Project : Identify  
+* Understanding Naive Bayes
+* Multinomial Naive Bayes
+* Finding category of article using MultinomialNB
 
 ### Module 9 : Feature Engineering, Hyper Parameter, Model Validation ( 3 hours )
+* Popular featurization using DictVector, Level Encoder, Count Vectorizer, TF-IDF
+* Grid Search
+* Cross Validation
+* Finding accuracy - Precision, Recall 
 
 ### Module 10 : Decision Trees & Random Forest ( 3 hours ) 
 * Understanding decision trees
 * Short-comings of decision trees.
-* Random Forest   
+* Random Forest 
+* Internals of Random Forest
+* Identification of handwritten digits on MNIST datasets
+* Using Random forest for finding important features 
 
 ### Module 11 : k-Means Clustering ( 3 hours )
 * Understanding unsupervised machine learning
