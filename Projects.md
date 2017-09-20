@@ -20,3 +20,26 @@ Hints:
 * df = df[~(df.F_weekly == 'Na')]
 
 3. Fake news detection
+
+
+
+1. Predicting which application in a cluster will go down based on traps generated
+2. Click & Revenue prediction using marketing data
+3. Predicting which parts of devices like UPS/lift so as to improve customer experience
+4. Finding right category of review comments.
+5. Summarizing comments for a product
+6. Finding  better match of CV for a JD
+7. Predicting Bus cancellations for providing travelers contingency plan
+8. Predicting possible customer from clicks
+
+## Predicting which application in a cluster will go down based on traps generated
+ABC is a data storage company. These data storage servers have many application running on them continuously which the clients use to monitor/analyze their data. These applications generate various traps for different scenarios. Based on these traps predicting when the server will go down.
+
+## Click & Revenue prediction using marketing data
+XYZ is a marketing division which plans various marketing events. It has records of many such previous events. Finding out the best marketing plan for higher clicks or revenue. Different marketing plans involve - google adwords, facebook, events etc.
+
+## Predicting category for review comments  
+UVW is bus aggregator. Passengers comments on each bus agency, travel etc. And, this is in huge numbers. For best customer service, such reviews needs critical evaluation by expert teams. Predicting right category based on content so that right team address them.
+
+## Finding  better match of CV for a JD
+XYZ is an agency where different companies provides Job Description for their requirements.This company gathers CV of lakhs of candidates across the country. Predicting the right CV for a particular JD of a specific company to improve conversion rate. This reduced number of interviews required to select a candidate.
