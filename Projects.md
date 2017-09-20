@@ -22,6 +22,8 @@ Hints:
 3. Fake news detection
 
 
+***
+
 
 1. Predicting which application in a cluster will go down based on traps generated
 2. Click & Revenue prediction using marketing data
